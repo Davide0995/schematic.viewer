@@ -23,7 +23,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "fflate": "^0.8.2",
+    "fflate": "^0.8.4",
     "three": "^0.186.1"
   },
   "devDependencies": {
